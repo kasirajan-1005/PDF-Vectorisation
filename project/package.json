@@ -1,0 +1,29 @@
+{
+  "name": "pdf-vectorisation-pipeline",
+  "version": "1.0.0",
+  "description": "A beginner-friendly PDF vectorisation pipeline using OpenAI embeddings and ChromaDB",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "ingest": "node ingest.js",
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "chromadb": "^1.9.2",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "openai": "^4.52.7",
+    "pdf-parse": "^1.1.1"
+  },
+  "keywords": [
+    "pdf",
+    "embeddings",
+    "chromadb",
+    "openai",
+    "vector-search",
+    "rag"
+  ],
+  "author": "",
+  "license": "MIT"
+}

@@ -1,0 +1,113 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R 5 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 6 0 R /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> >> >> >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> >> >> >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 8 0 R /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> >> >> >>
+endobj
+6 0 obj
+<< /Length 746 >>
+stream
+BT
+/F1 12 Tf
+50 720 Td
+(Introduction to Machine Learning) Tj
+0 -16 Td
+50 704 Td
+() Tj
+0 -16 Td
+50 688 Td
+(Machine learning is a branch of artificial intelligence that enables systems to learn and improve from experience without being explicitly programmed. It focuses on building applications that can access data and use it to learn for themselves.) Tj
+0 -16 Td
+50 672 Td
+() Tj
+0 -16 Td
+50 656 Td
+(The process begins with training data  a large dataset used to teach the model how to make predictions or decisions. During training, the algorithm adjusts its internal parameters to minimise prediction errors. Once trained, the model is evaluated on a separate test dataset to measure how well it generalises to new, unseen data.) Tj
+0 -16 Td
+ET
+endstream
+endobj
+7 0 obj
+<< /Length 910 >>
+stream
+BT
+/F1 12 Tf
+50 720 Td
+(Types of Machine Learning) Tj
+0 -16 Td
+50 704 Td
+() Tj
+0 -16 Td
+50 688 Td
+(Supervised Learning: The model learns from labelled examples. For each input in the training set there is a corresponding correct output. Common examples include email spam detection, image classification, and house price prediction.) Tj
+0 -16 Td
+50 672 Td
+() Tj
+0 -16 Td
+50 656 Td
+(Unsupervised Learning: The algorithm finds hidden patterns in data without any labels. Clustering algorithms such as k-means group similar data points together, while dimensionality reduction techniques like PCA compress data while preserving structure.) Tj
+0 -16 Td
+50 640 Td
+() Tj
+0 -16 Td
+50 624 Td
+(Reinforcement Learning: An agent learns by interacting with an environment and receiving rewards or penalties based on its actions. This approach has achieved superhuman performance in games like Chess and Go.) Tj
+0 -16 Td
+ET
+endstream
+endobj
+8 0 obj
+<< /Length 1003 >>
+stream
+BT
+/F1 12 Tf
+50 720 Td
+(Neural Networks and Deep Learning) Tj
+0 -16 Td
+50 704 Td
+() Tj
+0 -16 Td
+50 688 Td
+(A neural network is a computational model loosely inspired by the human brain. It consists of layers of interconnected nodes called neurons. The input layer receives raw data, hidden layers transform it through weighted connections and activation functions, and the output layer produces the final prediction.) Tj
+0 -16 Td
+50 672 Td
+() Tj
+0 -16 Td
+50 656 Td
+(Deep learning refers to neural networks with many hidden layers. These deep architectures are especially powerful for unstructured data such as images, audio, and text. Convolutional Neural Networks \(CNNs\) excel at image recognition, while Transformer models underpin modern large language models like GPT and BERT.) Tj
+0 -16 Td
+50 640 Td
+() Tj
+0 -16 Td
+50 624 Td
+(Training deep networks requires large amounts of labelled data and significant compute power, often provided by GPUs or specialised hardware such as TPUs.) Tj
+0 -16 Td
+ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000000 00000 n 
+0000000049 00000 n 
+0000000118 00000 n 
+0000000293 00000 n 
+0000000468 00000 n 
+0000000643 00000 n 
+0000001440 00000 n 
+0000002401 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+3456
+%%EOF
